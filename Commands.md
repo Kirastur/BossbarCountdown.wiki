@@ -14,17 +14,20 @@ Hide the Bossbar for the given player, so it is no longer visible. If the countd
 Remove the Bossbar from the given player. The Bossbar gets invisible, the countdown is stopped and all values (like the current progress) are removed. No event is fired and no command is executed.
 Annotation:  When the countdown reachs is's goal, the Bossbar is automatically removed, so you do not need an extra cencel.
 
+## /bbcd setprogress _Template_ _Player_ _newValue_
+Change the current progress to the new value. If the new value is behind the goal, this is handled as like the countdomn has reached the goal, e.g. executing the final action.
 
+## /bbcd setprogress _Template_ _Player_ _newValue_
+Change the speed of the countdown. Please don't set the speed to zero, use _start_ and _stop_ instead. If the progess moves avay from the goal, it cannot exceed the boundaries.
 
+## /bbcd settitle_Template_ _Player_ _newValue_
+Change the Bossbar's title. The title can contains spaces. Please don't quote the String with quatation marks.
 
+## /bbcd list
+List all configired tamplates.
 
-HELP ("help", false, false, false, false),
-	SHOW ("show", true, true, false, false),
-	HIDE ("hide", true, true, false, false),
-	SETPROGRESS ("setprogress", true, true, true, false),
-	SETSPEED ("setspeed", true, true, true, false),
-	SETTITLE ("settitle", true, true, true, true),
-	CANCEL ("cancel", true, true, false, false),
-	LIST ("list", false, false, false, false),
-	INFO ("info", false, false, false, false),
-	RELOAD ("reload", fals
+## /bbcd info
+Show all existing BossBars.
+
+## /bbcd help
+Show all subcommands available fpr the caller.
