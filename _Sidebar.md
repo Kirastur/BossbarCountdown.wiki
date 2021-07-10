@@ -1,5 +1,5 @@
 * [[Overview]]
 * [[Plugin Prerequisits]]
+* [[Business Logic]]
 * [[Commands]]
 * [[Permissions]]
-* [[Business Logic]]
