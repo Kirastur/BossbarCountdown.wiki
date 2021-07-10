@@ -1,3 +1,4 @@
+## Context
 This plugin is designed for timed quests, e.g. "collect 15 wood in 5 minutes" and works in conjunction with different quest plugins. When the quest plugin starts the quests (resp. the objective), it monitors the quest for two finalization situations (events):
 
 1. The player has collected his 15 woord in time. Then the quest plugin can cancel the Bossbar and continues with normal quest progress
@@ -12,6 +13,29 @@ Key features of the BossbarCountdown plugin are:
 
 If the agents logs out during countdown, the Bossbar gets deleted without any notification.
 
+## Invocation
+The BossbarCountdown has no integrated trigger to start a Bossbar on its own. A BossbarCountdown must be started from an external plugin, e.g. by using the `/bbcd` command or using the  API.
+
+## Action
+The Bossbar has a start-value, an end-value and a speed. At runtime, you can perform the following changes:
+
+* Change the current progress-value
+* Change the speed the progress gets decreased or increased
+* Change the title of the Bossbar
+* Pause the countdown and continue (unpause) with the countdown
+* Show and hide the Bossbar
+
+## Final
+If the progress has reached the end-value the following steps are executed:
+
+1. A custom event is sent
+2. The defined command is executed (with the server console as CommandSender)
+3. The Bossbar removes itself from the player
+
+## Cancel
+As long as the Bossbar has not reached the ent-value, you can cancel the Bossbar. This removes the Bossbar from the player so he has no chance any more to get the final tasks executed.
+
+## Templates
 The Bossbars are organzied in _Templates_. A Template defines:
 
 * The layout of the Bossbar (color, title etc.)
