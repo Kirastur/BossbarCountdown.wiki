@@ -1,4 +1,4 @@
-This plugin is designed for timed quests, e.g. "collect 15 wood in 5 minutes" and works in conjunction with different quest plugins. When the quest plugin starts the quests (resp. the objective), it monitors the quest for two finalization situations:
+This plugin is designed for timed quests, e.g. "collect 15 wood in 5 minutes" and works in conjunction with different quest plugins. When the quest plugin starts the quests (resp. the objective), it monitors the quest for two finalization situations (events):
 
 1. The player has collected his 15 woord in time. Then the quest plugin can cancel the Bossbar and continues with normal quest progress
 2. The Bossbar has reached its end value. Then the Bossbar notifys the quest plugin about the timeout. The questplugin cancels the quest and send the player back to start.
