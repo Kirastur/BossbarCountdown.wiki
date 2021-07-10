@@ -5,3 +5,4 @@
 * [[Permissions]]
 * [[Configuration]]
 >* [[Templates]]
+>* [[TemplateSet]]
