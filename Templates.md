@@ -18,8 +18,10 @@ Annotation: Some flags seems only to work in special worlds.
     Title: <String>
 Set the title of the Bossbar. The title can be changed at runtime using the `/bbcd settitle` command or the API. Default is an empty string.
 
+## Left
+    Left: <Numeric value of type double>
+Define sthe value of the left border of the bossbar. The classic bosbar has a range from 0.0 to 1.0. Bit the BossbarContrown you can define 
 
-	LEFT ("Left", "0.0"),
 	RIGHT ("Right", "1.0"),
 	START ("Start", "1.0"),
 	SPEED ("Speed", "-0.01"),
