@@ -13,7 +13,7 @@ Hide the Bossbar for the given player, so it is no longer visible. If the countd
 ## /bbcd cancel _Template_ _Player_
 Delete the Bossbar from the given player. The Bossbar gets removed from the player, the countdown is stopped and all values (like the current progress) are removed. No event is fired and no command is executed.
 
-Please cancel a Bossbar if it is no longer needed instead of stopping and hidig it.
+Please cancel a Bossbar if it is no longer needed instead of stopping and hiding it.
 
 Annotation:  When the countdown reachs is's goal, the Bossbar is automatically removed, so you do not need an extra cancel.
 
