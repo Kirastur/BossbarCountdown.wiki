@@ -20,11 +20,28 @@ Set the title of the Bossbar. The title can be changed at runtime using the `/bb
 
 ## Left
     Left: <Numeric value of type double>
-Define sthe value of the left border of the bossbar. The classic bosbar has a range from 0.0 to 1.0. Bit the BossbarContrown you can define 
+Define the left border of the bossbar. Default is "0.0".
 
-	RIGHT ("Right", "1.0"),
-	START ("Start", "1.0"),
-	SPEED ("Speed", "-0.01"),
+## Right
+    Right: <Numeric value of type double>
+Define the right border of the bossbar. The _Left_ and _Right_ parametrs define the scale of the Bossbar.  Default is "1.0".
+
+## Start
+    Start: <Numeric value of type double>
+Define the initial value that is assignd to the progress when the template is assigned to a player. If you design an normal countdown, this should the same as _Right_. Default is "1.0"
+
+## Speed
+    Speed: <Numeric value of type double>
+Define the initial speed of the Countdown. Every tick (which is 1/20 of a second) the progress is incremented by this value. To decrement the progress simply use a negative value. Default is "-0.01". Together with the other defaults (Left=0, Right=1) the Bossbar will run for 100 ticks, which are 5 seconds.
+
+## End
+    End: <Numeric value of type double>
+Define the goal the progress must reach to execute the final actions. Default is "0.0".
+
+	AUTOSTART ("Autostart", "true"),
+	AUTOSTART ("Autostart", "true"),
+	SHOW ("Show", "true"),
+	COMMAND ("Command", "");SPEED ("Speed", "-0.01"),
 	END ("End", "0.0"),
 	AUTOSTART ("Autostart", "true"),
 	SHOW ("Show", "true"),
