@@ -11,3 +11,4 @@
 >* [[BBCDTemplate Object]]
 >* [[BBCDBossBar Object]]
 >* [[BBCDGoalReachedEvent Object]]
+>* [[BBCDException Object]]
