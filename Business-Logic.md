@@ -42,7 +42,7 @@ The Bossbars are organzied in _Templates_. A Template defines:
 * The start-value, end-value and countdown-speed
 * The action which should be performed when the goal (end-value) is reached
 
-In contrast to the "classic" minecraft bossbar, where a bossbar can be assigned to multiple players, a BossbarCountdown can only assigned to a single player. Of cause you can assign the same template to different players, but each player will have its individual contdown progress.
+In contrast to the "classic" minecraft bossbar, where a bossbar can be assigned to multiple players, a BossbarCountdown can only assigned to a single player. Of course you can assign the same template to different players, but each player will have its individual contdown progress.
 
 At the same time, the same template can be assigent to the same player only once, so the combination of TemplateName and PlayerName is unique.
 
