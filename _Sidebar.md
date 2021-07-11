@@ -9,3 +9,4 @@
 * [[API]]
 >* [[BBCDAPI Object]]
 >* [[BBCDTemplate Object]]
+>* [[BBCDBossBar Object]]
