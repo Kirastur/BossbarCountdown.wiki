@@ -19,4 +19,4 @@ This plugin is delivered with a default template called "demo"
 2. Login with a player 
 3. Execute "bbcd start demo _Playername_" from the server console
   
-As a result you will see the Bossbar counting down, and when finished a message is sent to the player.
+As a result the player will see the Bossbar counting down, and when finished a message is sent to him.
