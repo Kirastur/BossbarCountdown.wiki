@@ -17,6 +17,6 @@ Sometimes in a quest you want to give the player only a limited amount of time t
 This plugin is delivered with a default template called "demo"
 1. Place the plugin into the server's plugin directory and start the server
 2. Login with a player 
-3. Execute "bbcd start demo <Playername>" from the server console
+3. Execute "bbcd start demo _Playername_" from the server console
   
 As a result you will see the Bossbar counting down, and when finished a message is sent to the player.
