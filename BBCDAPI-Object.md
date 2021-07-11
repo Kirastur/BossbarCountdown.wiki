@@ -1,0 +1,1 @@
+This is the primary object of the API. You can get it using the BBCDProvider as described in the [[API]] topic.
