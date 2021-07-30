@@ -1,5 +1,5 @@
 ## /bbcd start _Template_ _Player_
-Start a Bossbar with the given template for the given player. If the Bossbar does not exists, it will be created with the start-values and beginns countdown. If the Bossbar does already exists for this player, it will end the pause and continue with countdown.
+Start a Bossbar with the given template for the given player. If the Bossbar does not exists, it will be created with the start-values and begins countdown. If the Bossbar does already exists for this player, it will end the pause and continue with countdown.
 
 ## /bbcd stop _Template_ _Player_ 
 Stop a running Bosbar, so it will not countdown any longer. The Bossbar itself is not deleted and the visible status is not changed, only the progress is paused. An error message is displayed if the Bossbar does not exists for the given player.
