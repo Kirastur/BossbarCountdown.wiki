@@ -17,7 +17,7 @@ Before you can use the API, you must first include the _BossbarCountdown_ Artifa
         <dependency>
             <groupId>de.polarwolf</groupId>
             <artifactId>BossbarCountdown</artifactId>
-            <version>2.2</version>
+            <version>1.2</version>
             <scope>provided</scope>
         </dependency>
         ....
