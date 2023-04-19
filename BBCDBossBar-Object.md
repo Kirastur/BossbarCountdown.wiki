@@ -1,6 +1,6 @@
 This is the object which handles a runtime Bossbar attached to a player.
 
-**Attention:** Don't use the creator. Use `BBCDAPI.addBbcdBossBar` instead to use the internal Scheduler (see [[BBCDAPI]]).
+**Attention:** Don't use the creator. Use `BBCDAPI.addBbcdBossBar` instead to use the internal Scheduler (see [[BBCDAPI Object]]).
 	
 ## getName()
     public String getName()
