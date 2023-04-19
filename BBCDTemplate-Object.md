@@ -2,7 +2,7 @@ A bbcdTemplyte stores all information how to create a new bbcdBossbar (e.g. layo
 
 ## BBCDTemplate
     public BBCDTemplate(String name, Map<String,String> parameters) throws BBCDException
-Normally a BBCDTemplate is defined in the config file. But you are also able to create a template on the fly. The name/value pairs defining the template properties are given as Java Map-object.
+Normally a BBCDTemplate is defined in the config file. But you are also able to create a template on the fly. The name/value pairs defining the template properties are given as Java Map-object. The psiible attributes are desccribed in the [[Configuration]].
 
 ## getName
     public String getName()
