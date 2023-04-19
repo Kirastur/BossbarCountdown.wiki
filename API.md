@@ -1,5 +1,5 @@
 ## Maven
-Before you can use the API, you must first include the _BossbarCountdown_ Artifact to your plugin build. For this you must add the following lines to your _pom.xml_ file.
+Before you can use the API, you must first include the _BossbarCountdown_ Artifact into your plugin build. For this you must add the following lines to your _pom.xml_ file.
 
     <repositories>
         ....
