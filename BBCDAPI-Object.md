@@ -24,10 +24,6 @@ Create a bbcdBossBar from the given template and attach it to the given player. 
     public void cancel(Player player)
 Cancel all Bossbars for the given player. If you want to only cancel a specific Bossbar, you should use `BBCDBossBar.finish()`.
 
-## setConfig
-    public void setConfig (Plugin newPlugin, String newConfigPath)
-Set a new path where to load the TemplateSet from. You must call "reload" afterwards for the templateset to get loaded from the new location.
-
 ## reload()
     public void reload() throws BBCDException
 Reloads the complete TemplateSet with all Templates from configuration. The old TemplateSet is thrown away if successfull.
