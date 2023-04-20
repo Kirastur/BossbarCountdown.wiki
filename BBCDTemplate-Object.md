@@ -8,7 +8,7 @@ Normally a BBCDTemplate is defined in the config file. But you are also able to 
     public String getName()
 Get the name of the Template. The name must be unique.
 
-## getColor()
+## getColor
     public BarColor getColor()
 Get the color of the Bossbar.
 
@@ -24,19 +24,19 @@ Get the flags of the bossbar. If no flags are defined, an empty set is returned.
     public String getTitle()
 Get the initial title of the Bossbar. The title can lateron changed in the BBCDBossBar-Object.
 
-## getLeft()
+## getLeft
     public double getLeft()
 Get the value for the left border.
 
-## getRight()
+## getRight
     public double getRight()
 Get the value for the right border.
 
-## getStart()
+## getStart
     public double getStart()
 Get the initial value for the progress.
 
-## getSpeed()
+## getSpeed
     public double getSpeed()
 Get the initial value for the countdown-speed. The speed can lateron changed in the BBCDBossBar-Object.
 
@@ -52,7 +52,7 @@ Get the Autostart. If _true_, the countdown automatically starts on creation.
     public boolean isShow()
 Get the Show. If _true_, the Bossbar is visible on creation.
 
-## getCommand()
+## getCommand
     public String getCommand()
 Get the command which should be executed when the goal (the end-value) is reached.
 
