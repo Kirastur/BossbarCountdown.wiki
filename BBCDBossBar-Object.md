@@ -42,7 +42,7 @@ Get the current title.
     public void setTitle(String title)
 Set a new title for the Bossbar.
 
-## pisRunning
+## isRunning
     public boolean isRunning()
 Return _true_ if the countdown is currently running, or _false_ if the countdown is paused or the goal was already reached.
 
