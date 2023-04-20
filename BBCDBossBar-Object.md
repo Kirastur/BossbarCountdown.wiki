@@ -2,11 +2,11 @@ This is the object which handles a runtime Bossbar attached to a player.
 
 **Attention:** Don't use the creator. Use `BBCDAPI.addBbcdBossBar` instead to use the internal Scheduler (see [[BBCDAPI Object]]).
 	
-## getName()
+## getName
     public String getName()
 Get the Name of the template used for this Bossbar.
 
-## getBbcdTemplate()
+## getBbcdTemplate
     public BBCDTemplate getBbcdTemplate()
 Get the templated the BossBar is derived from.
 
@@ -50,19 +50,19 @@ Return _true_ if the countdown is currently running, or _false_ if the countdown
     public boolean isFinished()
 Return true if the Bossbar has finished. A finish can be the goal has been reached or the Bossbar was cancelled.
 
-## start()
+## start
     public void start() throws BBCDException
 Unpause the Bossbar so that the countdown contiues running. An exception is thrown if the Countdown has already finished.
 
-## stop()
+## stop
     public void stop()
 Pause the bossbar-countdown.
 
-## finish()
+## finish
     public void finish()
 Cancel the bbcdBossBar.
 
-## isVisible()
+## isVisible
     public boolean isVisible()
 Get the visible-state of the Bossbar.
 
