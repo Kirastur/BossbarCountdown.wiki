@@ -1,6 +1,6 @@
 This is the primary object of the API. You can get it using the _BBCDProvider_ as described in the [[API]] topic.
 
-## findTemplate(String templateName)
+## findTemplate
     public BBCDTemplate findTemplate(String templateName)
 Find a template by its name. The templates are defined in the configuration. You need a template if you want to create a bbcdBossBar. If there is no template with the given name, _null_ is returned.
 
@@ -24,6 +24,6 @@ Create a bbcdBossBar from the given template and attach it to the given player. 
     public void cancel(Player player)
 Cancel all Bossbars for the given player. If you want to only cancel a specific Bossbar, you should use `BBCDBossBar.finish()`.
 
-## reload()
+## reload
     public void reload() throws BBCDException
 Reloads the complete TemplateSet with all Templates from configuration. The old TemplateSet is thrown away if successfull.
