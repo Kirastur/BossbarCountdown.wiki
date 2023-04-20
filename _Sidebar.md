@@ -10,6 +10,7 @@
 >* [[BBCDAPI Object]]
 >* [[BBCDTemplate Object]]
 >* [[BBCDBossBar Object]]
+>* [[BBCDGetTemplatesEvent Object]]
 >* [[BBCDGoalReachedEvent Object]]
 >* [[BBCDException Object]]
 * [[Final Remarks]]
