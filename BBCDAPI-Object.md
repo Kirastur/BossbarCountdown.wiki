@@ -5,7 +5,7 @@ This is the primary object of the API. You can get it using the _BBCDProvider_ a
 Find a template by its name. The templates are defined in the configuration. You need a template if you want to create a bbcdBossBar. If there is no template with the given name, _null_ is returned.
 
 ## getTemplates
-    public Set<BBCDTemplate> getTemplates()
+    public List<BBCDTemplate> getTemplates()
 Get all templates as they are read from the configuration.
 
 ## findBbcdBossBar
